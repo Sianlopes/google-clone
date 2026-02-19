@@ -1,18 +1,21 @@
 {
-  "name": "google-clone-activity-3",
-  "private": true,
-  "version": "0.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite --host",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
-  "devDependencies": {
-    "vite": "^5.4.10"
-  }
+    "name":  "google-clone-activity-3",
+    "private":  true,
+    "version":  "0.0.0",
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "vite --host",
+                    "build":  "node ./node_modules/vite/bin/vite.js build",
+                    "preview":  "vite preview"
+                },
+    "dependencies":  {
+                         "react":  "^18.3.1",
+                         "react-dom":  "^18.3.1"
+                     },
+    "devDependencies":  {
+                            "vite":  "^5.4.10"
+                        },
+    "engines":  {
+                    "node":  "\u003e=18.18.0"
+                }
 }
