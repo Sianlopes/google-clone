@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google </title>
+  </head>
+  <body>
+    <div id="root">
+      <div style="font-family: Segoe UI, Arial, sans-serif; padding: 24px; color: #202124;">
+        Loading Google Clone...
+        <br />
+        If this page stays blank, start with <code>npm run dev</code> and open the exact Vite URL from terminal.
+      </div>
+    </div>
+    <script type="module">
+      import('/src/main.jsx').catch((error) => {
+        const root = document.getElementById('root');
+        if (!root) return;
+
+        const wrap = document.createElement('div');
+        wrap.style.fontFamily = 'Segoe UI, Arial, sans-serif';
+        wrap.style.padding = '24px';
+        wrap.style.color = '#b3261e';
+
+        const title = document.createElement('h2');
+        title.textContent = 'App failed to start';
+        title.style.marginTop = '0';
+
+        const tip = document.createElement('p');
+        tip.textContent =
+          'Use the Vite dev server (npm run dev). Do not use Live Server for React/Vite source files.';
+
+        const detail = document.createElement('pre');
+        detail.style.whiteSpace = 'pre-wrap';
+        detail.style.background = '#fde7e9';
+        detail.style.padding = '12px';
+        detail.style.borderRadius = '8px';
+        detail.style.color = '#202124';
+        detail.textContent = String(error?.message || error);
+
+        wrap.appendChild(title);
+        wrap.appendChild(tip);
+        wrap.appendChild(detail);
+
+        root.replaceChildren(wrap);
+      });
+    </script>
+  </body>
+</html>
